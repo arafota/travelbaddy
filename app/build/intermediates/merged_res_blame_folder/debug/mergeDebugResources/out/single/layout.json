@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/item_journal_entry.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/item_journal_entry.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/item_contact.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/item_contact.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_add_contact.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_add_contact.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_city_detail.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_city_detail.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_journal.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_journal.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/nav_header_main.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_contacts.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_contacts.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/item_city.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/item_city.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_login.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_add_journal_entry.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_add_journal_entry.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_register.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-mergeDebugResources-50:/layout/activity_language_selection.xml",
+        "source": "com.example.travelbuddy.app-main-53:/layout/activity_language_selection.xml"
+    }
+]

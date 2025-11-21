@@ -1,0 +1,170 @@
+[
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_add.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_favorite_border.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_favorite_border.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_item_contact.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/item_contact.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_error_image.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/error_image.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/menu_activity_main_drawer.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/menu/activity_main_drawer.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_journal.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_journal.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/menu_main_menu.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_login.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_photo_library.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_photo_library.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_main.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/xml_file_paths.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_search.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_language_selection.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_language_selection.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap_ic_launcher_round.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_city_detail.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_city_detail.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_item_journal_entry.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/item_journal_entry.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_register.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_nav_header_main.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_item_city.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/item_city.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_placeholder_image.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/placeholder_image.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_contacts.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_contacts.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/xml_network_security_config.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_add_journal_entry.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_add_journal_entry.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/menu_city_detail_menu.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/menu/city_detail_menu.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/layout_activity_add_contact.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/layout/activity_add_contact.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_add_photo.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_add_photo.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_contacts.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_contacts.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/mipmap_ic_launcher.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.travelbuddy.app-merged_res-55:/drawable_ic_favorite.xml.flat",
+        "source": "com.example.travelbuddy.app-main-57:/drawable/ic_favorite.xml"
+    }
+]

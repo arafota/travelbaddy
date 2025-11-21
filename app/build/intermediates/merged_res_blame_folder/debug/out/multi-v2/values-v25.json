@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.travelbuddy.app-mergeDebugResources-53:/values-v25/values-v25.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\HP\\Music\\aaaaaaa\\TravelBuddy\\caches\\8.10\\transforms\\01ad3fe76f836a0366a9c24e8c8c4d89\\transformed\\appcompat-1.6.1\\res\\values-v25\\values-v25.xml",
+                    "from": {
+                        "startLines": "2,3,4,6",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,126,209,308",
+                        "endLines": "2,3,5,7",
+                        "endColumns": "70,82,12,12",
+                        "endOffsets": "121,204,303,414"
+                    }
+                }
+            ]
+        }
+    ]
+}

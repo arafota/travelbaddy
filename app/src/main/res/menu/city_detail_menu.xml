@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <item
+        android:id="@+id/action_favorite"
+        android:icon="@drawable/ic_favorite_border"
+        android:title="@string/add_to_favorites"
+        app:showAsAction="ifRoom" />
+    
+    <item
+        android:id="@+id/action_journal"
+        android:icon="@drawable/ic_photo_library"
+        android:title="@string/journal"
+        app:showAsAction="ifRoom" />
+    
+    <item
+        android:id="@+id/action_contacts"
+        android:icon="@drawable/ic_contacts"
+        android:title="@string/contacts"
+        app:showAsAction="ifRoom" />
+        
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/search_online"
+        app:showAsAction="never" />
+        
+</menu> 

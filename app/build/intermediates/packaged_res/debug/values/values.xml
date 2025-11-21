@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FFC107</color>
+    <color name="black">#000000</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="icons">#FFFFFF</color>
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="action_register">S\'inscrire</string>
+    <string name="action_search">Rechercher</string>
+    <string name="action_sign_in">Se connecter</string>
+    <string name="add_caption">Ajouter une légende</string>
+    <string name="add_contact">Ajouter un contact</string>
+    <string name="add_photo">Ajouter une photo</string>
+    <string name="add_to_favorites">Ajouter aux favoris</string>
+    <string name="added_to_favorites">Ville ajoutée aux favoris</string>
+    <string name="already_account">Déjà un compte? Se connecter</string>
+    <string name="app_name">Travel Buddy</string>
+    <string name="apply">Appliquer</string>
+    <string name="call">Appeler</string>
+    <string name="call_tourist_office">Appeler l\'office de tourisme</string>
+    <string name="cancel">Annuler</string>
+    <string name="choose_from_gallery">Choisir depuis la galerie</string>
+    <string name="city_details">Détails de la ville</string>
+    <string name="city_image">Image de la ville</string>
+    <string name="contact_added">Contact ajouté avec succès</string>
+    <string name="contact_delete_confirm">Supprimer ce contact?</string>
+    <string name="contact_name">Nom du contact</string>
+    <string name="contact_note">Note (facultatif)</string>
+    <string name="contact_phone">Numéro de téléphone</string>
+    <string name="contacts">Contacts locaux</string>
+    <string name="english">Anglais</string>
+    <string name="enter_caption">Entrez une légende pour votre photo…</string>
+    <string name="error_camera_permission">Permission de caméra requise</string>
+    <string name="error_city_not_found">Ville non trouvée</string>
+    <string name="error_fields_required">Tous les champs sont obligatoires</string>
+    <string name="error_image">image_erreur</string>
+    <string name="error_loading_cities">Impossible de charger les villes.</string>
+    <string name="error_login_failed">Échec de la connexion. Vérifiez vos identifiants.</string>
+    <string name="error_login_required">Vous devez être connecté pour ajouter aux favoris</string>
+    <string name="error_network">Erreur réseau. Vérifiez votre connexion.</string>
+    <string name="error_no_camera_app">Aucune application de caméra trouvée</string>
+    <string name="error_passwords_dont_match">Les mots de passe ne correspondent pas</string>
+    <string name="error_phone_permission">Permission d\'appel téléphonique requise</string>
+    <string name="error_registration_failed">L\'inscription a échoué. Veuillez réessayer.</string>
+    <string name="error_saving_photo">Erreur lors de la sauvegarde de la photo</string>
+    <string name="error_sms_permission">Permission de SMS requise</string>
+    <string name="error_storage_permission">Permission de stockage requise</string>
+    <string name="error_user_exists">Un utilisateur avec cet email existe déjà</string>
+    <string name="french">Français</string>
+    <string name="journal">Journal de voyage</string>
+    <string name="journal_entry_added">Photo ajoutée au journal</string>
+    <string name="journal_entry_delete_confirm">Supprimer cette photo du journal?</string>
+    <string name="location_on_map">Emplacement sur la carte</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_language">Langue</string>
+    <string name="nav_logout">Déconnexion</string>
+    <string name="nav_profile">Profil</string>
+    <string name="navigation_drawer_close">Fermer le menu de navigation</string>
+    <string name="navigation_drawer_open">Ouvrir le menu de navigation</string>
+    <string name="no">Non</string>
+    <string name="no_account">Pas encore de compte? S\'inscrire</string>
+    <string name="no_contacts">Aucun contact enregistré</string>
+    <string name="no_journal_entries">Aucune photo dans le journal</string>
+    <string name="placeholder_image">image_temporaire</string>
+    <string name="prompt_confirm_password">Confirmer le mot de passe</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Mot de passe</string>
+    <string name="prompt_username">Nom d\'utilisateur</string>
+    <string name="registration_success">Inscription réussie! Veuillez vous connecter.</string>
+    <string name="remove_from_favorites">Retirer des favoris</string>
+    <string name="removed_from_favorites">Ville retirée des favoris</string>
+    <string name="save">Enregistrer</string>
+    <string name="search_online">Rechercher en ligne</string>
+    <string name="select_language">Sélectionnez une langue</string>
+    <string name="send_inquiry">Envoyer une demande</string>
+    <string name="send_sms">Envoyer un SMS</string>
+    <string name="take_photo">Prendre une photo</string>
+    <string name="yes">Oui</string>
+    <style name="Theme.TravelBuddy" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        
+        <item name="android:textColorPrimary">@color/primary_text</item>
+        <item name="android:textColorSecondary">@color/secondary_text</item>
+        
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.TravelBuddy.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="Theme.TravelBuddy.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.TravelBuddy.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+</resources>

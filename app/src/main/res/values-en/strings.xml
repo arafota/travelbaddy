@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Travel Buddy</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_language">Language</string>
+    <string name="nav_logout">Logout</string>
+    
+    <!-- Actions -->
+    <string name="action_search">Search</string>
+    
+    <!-- Login et Register -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_username">Username</string>
+    <string name="prompt_password">Password</string>
+    <string name="prompt_confirm_password">Confirm Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_register">Register</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="already_account">Already have an account? Sign In</string>
+    
+    <!-- Langue -->
+    <string name="select_language">Select a language</string>
+    <string name="french">French</string>
+    <string name="english">English</string>
+    <string name="apply">Apply</string>
+    
+    <!-- Erreurs -->
+    <string name="error_fields_required">All fields are required</string>
+    <string name="error_passwords_dont_match">Passwords don\'t match</string>
+    <string name="error_user_exists">A user with this email already exists</string>
+    <string name="error_login_failed">Login failed. Check your credentials.</string>
+    <string name="error_registration_failed">Registration failed. Please try again.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="error_loading_cities">Unable to load cities.</string>
+    
+    <!-- Succès -->
+    <string name="registration_success">Registration successful! Please sign in.</string>
+    
+    <!-- Villes -->
+    <string name="city_details">City Details</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="call_tourist_office">Call Tourist Office</string>
+    <string name="send_inquiry">Send Inquiry</string>
+    <string name="search_online">Search Online</string>
+</resources> 

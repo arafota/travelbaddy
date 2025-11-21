@@ -1,0 +1,549 @@
+-- Merging decision tree log ---
+meta-data#com.google.android.geo.API_KEY
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:29:9-31:47
+	android:value
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:31:13-44
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:30:13-58
+manifest
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:2:1-89:12
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:2:1-89:12
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:2:1-89:12
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:2:1-89:12
+MERGED from [androidx.databinding:viewbinding:8.9.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\cb43074ce0d97f36490f0e715a5ce61b\transformed\jetified-viewbinding-8.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a34303f19c5bd85463acbc91d3e667f4\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bb7c1c5d6a73b2868f790863f7863684\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a8e0396c23fe57e1fdfc66479ad2ddd0\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ffc00765ec32336473d335f25afc55d6\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5e4f0f8b6543c9f9c8ee408aad75ba9d\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\30bdb5bc90c10ff6ef5a1b7612995152\transformed\navigation-fragment-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3ae31d535914326f293a19b7a4e28b24\transformed\navigation-ui-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5ea54815b4811f12c54adb029a74805c\transformed\navigation-ui-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7234f5e1dddb53cecfa48d36b4960e38\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\297c163970bfd1a5f8eecdc421657b83\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bbb8d57b5c5048d4c421b0c385921b97\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3b814a7904365bee4320c4d88d46db0c\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:17:1-44:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2e6aa4c77bfec2bdd1c9ddf209fd31a9\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\31a9251891e3b3fb553d6080ba1fd7d1\transformed\jetified-play-services-location-21.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1aa86b2d34634d914a0706538b2bd0b0\transformed\jetified-play-services-tasks-18.0.2\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1bebe75746fb36fc3075980b49130bf3\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\86b9717ca7daf30c67ce3e317f9dfddb\transformed\fragment-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\18ed5eb081c4e4459409730922faf8ac\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bbbf79420f1122b03dcf73055b87da44\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ff9b4c41790e341dea6990a0d958d146\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\efe257912c36d1007e4e2ee3a5b7f501\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\13eaeff38e937bac92b17cfc444a7b18\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1865703e431031a1cd0251bea6ddd7f1\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\aa976768a1940416d69b7ecc0c7e17b5\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bffca67d4215aef66d210a657d3a8262\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\807cfe4c7641b13fb85cebc640c76d4b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e073f1d60bd7bed7e9d0e95b1d3ab827\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\f14e6ca7d7762b02449e49572403178a\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\08e258d179558aa1036ba3f6f72ac7de\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e02de4e207024b8e5c17d2e746a4def0\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\92b1cd9ce4c8c8a88548249f8a8b9d30\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bd83d5f584e83cd4452c0675c53aea73\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d0b238aa17af2e7112835ac17d031352\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5751245edfb404471aa29bde03a83edd\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\4e85b2d47cb03fb9f6681e68e466a9d8\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1e0d5c3f481f8e68a643f6313170ca50\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d60384e3264123ec763ce5488c40c5c0\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d342b8aa1306b0d21cd8b568c5f7476b\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\92981962c789b77876d5927c3fa0a509\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\efccc9c9ef4cd20bcb5c3f4e61c160e2\transformed\transition-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d60f6a62be90812db471c6b6c1e5521f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\725346e604afc72c68c8a6a268b88e4c\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5d4a62dfc3d37c51d621d61b416fd53d\transformed\jetified-lifecycle-livedata-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e1148748c0cebab0811c71b2758c4077\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:2:1-14:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ec7f75c2ef97acd2d2a08c757fa15448\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3be24007a022f655da9e160b5f16ef29\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e215fc905518893496c903522efe78ad\transformed\exifinterface-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\06fe97b206e3b5ea211bfbdd8350a69e\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e80e02f6615d572b89934e78c1af9a96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a8e4606f5ee79a02296bccdb1675231a\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\60dab124e24bf0247601693282b51f94\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ae67536c1a48d49b222dc7b03bc73ff6\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7d183bdf889b21931a389a778f2bd5bb\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bfffc7877ceb8e5f073351eb6893e38f\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2bd35ae5da2deb6073cf476eb5ffb1e8\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:4:5-38
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:24:5-67
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:8:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:9:22-78
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:10:5-65
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:10:22-62
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:11:5-80
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:11:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:12:5-13:51
+	android:maxSdkVersion
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:13:22-48
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:12:22-78
+uses-permission#android.permission.CALL_PHONE
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:14:5-69
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:14:22-66
+uses-permission#android.permission.SEND_SMS
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:15:5-67
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:15:22-64
+application
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:17:5-87:19
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:17:5-87:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7234f5e1dddb53cecfa48d36b4960e38\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7234f5e1dddb53cecfa48d36b4960e38\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\297c163970bfd1a5f8eecdc421657b83\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\297c163970bfd1a5f8eecdc421657b83\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\31a9251891e3b3fb553d6080ba1fd7d1\transformed\jetified-play-services-location-21.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\31a9251891e3b3fb553d6080ba1fd7d1\transformed\jetified-play-services-location-21.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1aa86b2d34634d914a0706538b2bd0b0\transformed\jetified-play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1aa86b2d34634d914a0706538b2bd0b0\transformed\jetified-play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:7:5-12:19
+MERGED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:7:5-12:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e80e02f6615d572b89934e78c1af9a96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e80e02f6615d572b89934e78c1af9a96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:23:9-35
+	android:label
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:21:9-41
+	android:roundIcon
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:22:9-54
+	android:icon
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:20:9-43
+	android:allowBackup
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:19:9-35
+	android:theme
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:24:9-49
+	android:networkSecurityConfig
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:26:9-69
+	android:usesCleartextTraffic
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:25:9-44
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:18:9-47
+activity#com.example.travelbuddy.LoginActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:33:9-40:20
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:35:13-36
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:34:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:36:13-39:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:37:17-69
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:37:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:38:17-77
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:38:27-74
+activity#com.example.travelbuddy.RegisterActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:42:9-44:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:44:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:43:13-45
+activity#com.example.travelbuddy.MainActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:46:9-48:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:48:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:47:13-41
+activity#com.example.travelbuddy.LanguageSelectionActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:50:9-52:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:52:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:51:13-54
+activity#com.example.travelbuddy.CityDetailActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:55:9-57:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:57:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:56:13-47
+activity#com.example.travelbuddy.JournalActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:60:9-62:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:62:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:61:13-44
+activity#com.example.travelbuddy.AddJournalEntryActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:64:9-66:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:66:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:65:13-52
+activity#com.example.travelbuddy.ContactsActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:68:9-70:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:70:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:69:13-45
+activity#com.example.travelbuddy.AddContactActivity
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:72:9-74:40
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:74:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:73:13-47
+provider#androidx.core.content.FileProvider
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:77:9-85:20
+	android:grantUriPermissions
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:81:13-47
+	android:authorities
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:79:13-71
+	android:exported
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:80:13-37
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:78:13-62
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:82:13-84:54
+	android:resource
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:84:17-51
+	android:name
+		ADDED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml:83:17-67
+uses-sdk
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.9.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\cb43074ce0d97f36490f0e715a5ce61b\transformed\jetified-viewbinding-8.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.9.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\cb43074ce0d97f36490f0e715a5ce61b\transformed\jetified-viewbinding-8.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a34303f19c5bd85463acbc91d3e667f4\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a34303f19c5bd85463acbc91d3e667f4\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bb7c1c5d6a73b2868f790863f7863684\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bb7c1c5d6a73b2868f790863f7863684\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a8e0396c23fe57e1fdfc66479ad2ddd0\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a8e0396c23fe57e1fdfc66479ad2ddd0\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ffc00765ec32336473d335f25afc55d6\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ffc00765ec32336473d335f25afc55d6\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5e4f0f8b6543c9f9c8ee408aad75ba9d\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5e4f0f8b6543c9f9c8ee408aad75ba9d\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\30bdb5bc90c10ff6ef5a1b7612995152\transformed\navigation-fragment-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\30bdb5bc90c10ff6ef5a1b7612995152\transformed\navigation-fragment-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3ae31d535914326f293a19b7a4e28b24\transformed\navigation-ui-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3ae31d535914326f293a19b7a4e28b24\transformed\navigation-ui-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5ea54815b4811f12c54adb029a74805c\transformed\navigation-ui-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5ea54815b4811f12c54adb029a74805c\transformed\navigation-ui-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7234f5e1dddb53cecfa48d36b4960e38\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7234f5e1dddb53cecfa48d36b4960e38\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\297c163970bfd1a5f8eecdc421657b83\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\297c163970bfd1a5f8eecdc421657b83\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bbb8d57b5c5048d4c421b0c385921b97\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bbb8d57b5c5048d4c421b0c385921b97\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3b814a7904365bee4320c4d88d46db0c\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3b814a7904365bee4320c4d88d46db0c\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2e6aa4c77bfec2bdd1c9ddf209fd31a9\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2e6aa4c77bfec2bdd1c9ddf209fd31a9\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\31a9251891e3b3fb553d6080ba1fd7d1\transformed\jetified-play-services-location-21.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\31a9251891e3b3fb553d6080ba1fd7d1\transformed\jetified-play-services-location-21.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1aa86b2d34634d914a0706538b2bd0b0\transformed\jetified-play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1aa86b2d34634d914a0706538b2bd0b0\transformed\jetified-play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1bebe75746fb36fc3075980b49130bf3\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1bebe75746fb36fc3075980b49130bf3\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\86b9717ca7daf30c67ce3e317f9dfddb\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\86b9717ca7daf30c67ce3e317f9dfddb\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\18ed5eb081c4e4459409730922faf8ac\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\18ed5eb081c4e4459409730922faf8ac\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bbbf79420f1122b03dcf73055b87da44\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bbbf79420f1122b03dcf73055b87da44\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ff9b4c41790e341dea6990a0d958d146\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ff9b4c41790e341dea6990a0d958d146\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\efe257912c36d1007e4e2ee3a5b7f501\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\efe257912c36d1007e4e2ee3a5b7f501\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\13eaeff38e937bac92b17cfc444a7b18\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\13eaeff38e937bac92b17cfc444a7b18\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1865703e431031a1cd0251bea6ddd7f1\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1865703e431031a1cd0251bea6ddd7f1\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\aa976768a1940416d69b7ecc0c7e17b5\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\aa976768a1940416d69b7ecc0c7e17b5\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bffca67d4215aef66d210a657d3a8262\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bffca67d4215aef66d210a657d3a8262\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\807cfe4c7641b13fb85cebc640c76d4b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\807cfe4c7641b13fb85cebc640c76d4b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e073f1d60bd7bed7e9d0e95b1d3ab827\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e073f1d60bd7bed7e9d0e95b1d3ab827\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\f14e6ca7d7762b02449e49572403178a\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\f14e6ca7d7762b02449e49572403178a\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\08e258d179558aa1036ba3f6f72ac7de\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\08e258d179558aa1036ba3f6f72ac7de\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e02de4e207024b8e5c17d2e746a4def0\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e02de4e207024b8e5c17d2e746a4def0\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\92b1cd9ce4c8c8a88548249f8a8b9d30\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\92b1cd9ce4c8c8a88548249f8a8b9d30\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bd83d5f584e83cd4452c0675c53aea73\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bd83d5f584e83cd4452c0675c53aea73\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d0b238aa17af2e7112835ac17d031352\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d0b238aa17af2e7112835ac17d031352\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5751245edfb404471aa29bde03a83edd\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5751245edfb404471aa29bde03a83edd\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\4e85b2d47cb03fb9f6681e68e466a9d8\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\4e85b2d47cb03fb9f6681e68e466a9d8\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1e0d5c3f481f8e68a643f6313170ca50\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\1e0d5c3f481f8e68a643f6313170ca50\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d60384e3264123ec763ce5488c40c5c0\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d60384e3264123ec763ce5488c40c5c0\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d342b8aa1306b0d21cd8b568c5f7476b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d342b8aa1306b0d21cd8b568c5f7476b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\92981962c789b77876d5927c3fa0a509\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\92981962c789b77876d5927c3fa0a509\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\efccc9c9ef4cd20bcb5c3f4e61c160e2\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\efccc9c9ef4cd20bcb5c3f4e61c160e2\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d60f6a62be90812db471c6b6c1e5521f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d60f6a62be90812db471c6b6c1e5521f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\725346e604afc72c68c8a6a268b88e4c\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\725346e604afc72c68c8a6a268b88e4c\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5d4a62dfc3d37c51d621d61b416fd53d\transformed\jetified-lifecycle-livedata-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\5d4a62dfc3d37c51d621d61b416fd53d\transformed\jetified-lifecycle-livedata-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e1148748c0cebab0811c71b2758c4077\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e1148748c0cebab0811c71b2758c4077\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ec7f75c2ef97acd2d2a08c757fa15448\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ec7f75c2ef97acd2d2a08c757fa15448\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3be24007a022f655da9e160b5f16ef29\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\3be24007a022f655da9e160b5f16ef29\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e215fc905518893496c903522efe78ad\transformed\exifinterface-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e215fc905518893496c903522efe78ad\transformed\exifinterface-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\06fe97b206e3b5ea211bfbdd8350a69e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\06fe97b206e3b5ea211bfbdd8350a69e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e80e02f6615d572b89934e78c1af9a96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\e80e02f6615d572b89934e78c1af9a96\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a8e4606f5ee79a02296bccdb1675231a\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\a8e4606f5ee79a02296bccdb1675231a\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\60dab124e24bf0247601693282b51f94\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\60dab124e24bf0247601693282b51f94\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ae67536c1a48d49b222dc7b03bc73ff6\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\ae67536c1a48d49b222dc7b03bc73ff6\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7d183bdf889b21931a389a778f2bd5bb\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\7d183bdf889b21931a389a778f2bd5bb\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bfffc7877ceb8e5f073351eb6893e38f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\bfffc7877ceb8e5f073351eb6893e38f\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2bd35ae5da2deb6073cf476eb5ffb1e8\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2bd35ae5da2deb6073cf476eb5ffb1e8\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\HP\Pictures\aaaaaaa\TravelBuddy\app\src\main\AndroidManifest.xml
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:28:9-32
+queries
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2d04454eb1d32e27e0ea5db60271bb4c\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:40:13-50
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\b91ae5a7e21e4c81db6642b97b61e9e2\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\2aed34674a617dea3765e4934a7f5cbb\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\943f27af2cda4be001b6c67ae02ec3ae\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\0745db0fd31209eae1afdfcfb83838a5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\6d057bdb436c2724e775dea084042e29\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\33ff391de0dc0eb02aa3ca9fb44c3de3\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.travelbuddy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.travelbuddy.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\07f83f4add0f58469718156f2d1eab45\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+provider#com.squareup.picasso.PicassoProvider
+ADDED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:8:9-11:40
+	android:authorities
+		ADDED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:10:13-72
+	android:exported
+		ADDED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:11:13-37
+	android:name
+		ADDED from [com.squareup.picasso:picasso:2.8] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\dab8537fac97d88cfb426fe1cff53b9d\transformed\jetified-picasso-2.8\AndroidManifest.xml:9:13-64
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\HP\Music\aaaaaaa\TravelBuddy\caches\8.11.1\transforms\d5ac22c2c75f0dcc2e085d0526efc1e0\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
